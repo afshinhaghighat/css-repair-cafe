@@ -1,0 +1,21 @@
+{
+  "id": "flex-squish",
+  "title": "The row that shoves its button out",
+  "category": "overflow",
+  "difficulty": 2,
+  "order": 3,
+  "brief": "Big orders push the “Reorder” button out of the row, even though the item list is supposed to end in “…”.",
+  "goal": "Long item lists truncate with an ellipsis and every “Reorder” button stays inside its row.",
+  "hints": [
+    "`.order__items` already has `text-overflow: ellipsis`, so why doesn't it truncate? Look at the flex item that contains it.",
+    "Flex items default to `min-width: auto`, which means “never shrink below my content”. With `white-space: nowrap`, the content is one very long line.",
+    "Add `min-width: 0;` to `.order__meta` so the flex item is allowed to shrink and the ellipsis can kick in."
+  ],
+  "explanation": "A flex item's automatic minimum size is its min-content width. Long unbreakable content (nowrap text, wide images, code) then refuses to shrink and overflows the container. `min-width: 0` (or `overflow: hidden` on the item) removes that floor. The same thing happens in grid with `1fr` tracks, which is why `minmax(0, 1fr)` exists.",
+  "viewports": [480],
+  "checks": [
+    { "type": "contained", "selector": ".order__btn", "within": ".order", "label": "The “Reorder” button stays inside its row" },
+    { "type": "noOverflow", "selector": ".order", "label": "Everything in the row fits inside it" },
+    { "type": "noOverflow", "label": "The page doesn't scroll sideways" }
+  ]
+}
