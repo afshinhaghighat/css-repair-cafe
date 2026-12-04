@@ -1,0 +1,219 @@
+---
+import Base from '../layouts/Base.astro';
+import CafeApp from '../components/CafeApp.tsx';
+import { exercises } from '../lib/exercises';
+import { CATEGORY_LABELS, type Category } from '../lib/types';
+import '../styles/global.css';
+
+const repo = 'https://github.com/afshinhaghighat/css-repair-cafe';
+const categories = (Object.keys(CATEGORY_LABELS) as Category[]).map((id) => ({
+  id,
+  label: CATEGORY_LABELS[id],
+  items: exercises.filter((e) => e.category === id),
+}));
+const checkTypes = [
+  ['visible', 'Hit-tests the centre and corners of an element. Catches clipping and anything painted on top.'],
+  ['contained', 'The element’s box must sit inside another element’s box.'],
+  ['noOverflow', 'An element, or the whole page, must not scroll sideways.'],
+  ['columns', 'Counts distinct columns among matching elements.'],
+  ['aspectRatio', 'Rendered width ÷ height must match a ratio.'],
+  ['sticks', 'Scrolls the page and expects a sticky element at a given offset.'],
+];
+const exampleJson = `{
+  "id": "clipped-popover",
+  "title": "The clipped popover",
+  "category": "overflow",
+  "difficulty": 1,
+  "order": 1,
+  "brief": "The “Customise” menu is cut off at the card’s edge.",
+  "goal": "The whole popover menu is visible.",
+  "hints": ["Nudge…", "Pointer…", "Answer…"],
+  "explanation": "Any overflow other than visible clips…",
+  "viewports": [640],
+  "checks": [
+    { "type": "visible", "selector": ".popover",
+      "label": "The whole popover menu can be seen" }
+  ]
+}`;
+---
+<Base
+  title="CSS Repair Café · learn layout debugging by fixing broken examples"
+  description="Interactive CSS layout debugging exercises: fix clipped popovers, z-index traps and overflowing grids in a sandboxed editor with staged hints, an expected result and automatic checks."
+>
+  <a class="skip" href="#workbench">Skip to the workbench</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="CSS Repair Café, home">
+      <svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true" class="brand__mark">
+        <rect width="40" height="40" rx="11" />
+        <path d="M10 17h16v6a8 8 0 0 1-8 8h0a8 8 0 0 1-8-8z" class="brand__cup" />
+        <path d="M26 19h2.5a3.5 3.5 0 0 1 0 7H26" class="brand__handle" />
+        <path d="M15 8c-1.2 2.4 1.2 3.6 0 6M20 7c-1.2 2.4 1.2 3.6 0 7" class="brand__steam" />
+      </svg>
+      <span>CSS Repair Café</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="#workbench">Workbench</a>
+      <a href="#how">How it works</a>
+      <a href="#authoring">Write an exercise</a>
+      <a href={repo} rel="noopener">GitHub</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch between light and dark mode" data-theme-toggle>
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path class="sun" d="M12 4V2m0 20v-2m8-8h2M2 12h2m13.66-5.66 1.41-1.41M4.93 19.07l1.41-1.41m0-11.32L4.93 4.93m14.14 14.14-1.41-1.41M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10z"/><path class="moon" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+    </button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero__copy">
+        <p class="pill"><span class="pill__dot"></span> Open daily · broken layouts welcome</p>
+        <h1>Bring us your <em>broken</em> layouts.</h1>
+        <p class="hero__lede">
+          CSS Repair Café teaches layout debugging with real, broken examples. Pick a repair ticket, fix the CSS,
+          compare your work with the expected result and let the quality check prove it.
+        </p>
+        <div class="hero__actions">
+          <a class="button button--primary button--large" href="#workbench">Pick a repair ticket</a>
+          <a class="button button--ghost button--large" href="#authoring">Write your own exercise</a>
+        </div>
+        <ul class="hero__facts">
+          <li><strong>{exercises.length}</strong> repair tickets</li>
+          <li><strong>{categories.length}</strong> layout topics</li>
+          <li><strong>0</strong> installs, all in the browser</li>
+        </ul>
+      </div>
+      <div class="chalkboard" aria-label="Today's repairs">
+        <p class="chalkboard__title">Today’s repairs</p>
+        {categories.map((c) => (
+          <div class="chalkboard__group">
+            <p class="chalkboard__cat">{c.label}</p>
+            <ul>
+              {c.items.map((e) => (
+                <li>
+                  <a href={`#ticket/${e.id}`}>{e.title.replace(/^The /, '')}</a>
+                  <span class="chalkboard__dots" aria-hidden="true"></span>
+                  <span class="chalkboard__level">{'●'.repeat(e.difficulty)}{'○'.repeat(3 - e.difficulty)}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+        <p class="chalkboard__foot">Hints on the house. Solutions on request.</p>
+      </div>
+    </section>
+
+    <section class="section section--bench" id="workbench" aria-labelledby="workbench-title">
+      <div class="section__intro">
+        <p class="eyebrow">The workbench</p>
+        <h2 id="workbench-title">Pick a ticket. Fix the layout. Earn a stamp.</h2>
+        <p>
+          Every exercise runs in its own sandboxed frame. Your drafts are saved per exercise in this browser,
+          and <strong>Reset</strong> always brings back the exact starter code.
+        </p>
+      </div>
+      <CafeApp client:load />
+    </section>
+
+    <section class="section" id="how" aria-labelledby="how-title">
+      <div class="section__intro">
+        <p class="eyebrow">How it works</p>
+        <h2 id="how-title">A repair in four steps</h2>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <span class="step__no">1</span>
+          <h3>Read the ticket</h3>
+          <p>Each ticket describes a real-world layout complaint and what “fixed” looks like.</p>
+        </li>
+        <li class="step">
+          <span class="step__no">2</span>
+          <h3>Edit the CSS</h3>
+          <p>A CodeMirror editor with live preview. Typos are flagged inline and never break the editor.</p>
+        </li>
+        <li class="step">
+          <span class="step__no">3</span>
+          <h3>Compare</h3>
+          <p>Flip to the expected result, view both side by side or blend them with the onion-skin slider.</p>
+        </li>
+        <li class="step">
+          <span class="step__no">4</span>
+          <h3>Check</h3>
+          <p>Checks measure the real layout: hit tests, overflow, columns, aspect ratio and sticky offsets.</p>
+        </li>
+      </ol>
+
+      <div class="pipeline" aria-label="How a check runs">
+        <div class="pipeline__node">
+          <span class="pipeline__label">exercises/&lt;id&gt;/</span>
+          <span>HTML, starter and solution CSS, checks</span>
+        </div>
+        <span class="pipeline__arrow" aria-hidden="true">→</span>
+        <div class="pipeline__node">
+          <span class="pipeline__label">srcdoc + CSP</span>
+          <span>No network, nonce-locked runner, escaped CSS</span>
+        </div>
+        <span class="pipeline__arrow" aria-hidden="true">→</span>
+        <div class="pipeline__node pipeline__node--accent">
+          <span class="pipeline__label">sandboxed iframe</span>
+          <span>Opaque origin, one fresh frame per viewport</span>
+        </div>
+        <span class="pipeline__arrow" aria-hidden="true">→</span>
+        <div class="pipeline__node">
+          <span class="pipeline__label">postMessage</span>
+          <span>Pass or fail, with what got in the way</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="authoring" aria-labelledby="authoring-title">
+      <div class="section__intro">
+        <p class="eyebrow">Write an exercise</p>
+        <h2 id="authoring-title">Four small files per ticket</h2>
+        <p>
+          Drop a folder into <code>exercises/</code> and it shows up on the menu. A test makes sure the starter fails
+          and the solution passes, so every ticket stays honest.
+        </p>
+      </div>
+      <div class="authoring">
+        <div class="filetree" aria-label="Exercise folder">
+          <p class="filetree__root">exercises/clipped-popover/</p>
+          <ul>
+            <li><code>exercise.json</code><span>title, story, hints, checks</span></li>
+            <li><code>index.html</code><span>the markup (read-only)</span></li>
+            <li><code>starter.css</code><span>the broken styles</span></li>
+            <li><code>solution.css</code><span>the expected result</span></li>
+          </ul>
+          <a class="button button--ghost" href={`${repo}/blob/main/docs/authoring.md`} rel="noopener">Read the authoring guide</a>
+        </div>
+        <pre class="codeblock" aria-label="Example exercise.json"><code>{exampleJson}</code></pre>
+      </div>
+      <div class="checktypes">
+        {checkTypes.map(([name, text]) => (
+          <div class="checktype">
+            <code>{name}</code>
+            <p>{text}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      Made by <a href="https://afshin.dev" rel="author">Afshin Haghighatnia</a> · <a href={repo} rel="noopener">Source on GitHub</a> · MIT licensed
+    </p>
+    <p class="site-footer__small">No tracking. Your drafts stay in this browser.</p>
+  </footer>
+
+  <script>
+    const root = document.documentElement;
+    const media = window.matchMedia('(prefers-color-scheme: dark)');
+    document.querySelector('[data-theme-toggle]')?.addEventListener('click', () => {
+      const current = root.dataset.theme ?? (media.matches ? 'dark' : 'light');
+      const next = current === 'dark' ? 'light' : 'dark';
+      root.dataset.theme = next;
+      try {
+        localStorage.setItem('css-repair-cafe:theme', next);
+      } catch {}
+    });
+  </script>
+</Base>
