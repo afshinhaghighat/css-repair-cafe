@@ -1,0 +1,47 @@
+.page {
+  min-height: 100vh;
+  padding: 24px;
+  background: #2b1d14;
+  color: #fff3e6;
+}
+
+.board__head h1 {
+  margin: 0;
+  font-size: 26px;
+}
+
+.board__head p {
+  margin: 4px 0 20px;
+  color: #d9c1a6;
+}
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(3, 220px);
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tile {
+  padding: 16px;
+  border: 1px solid rgb(255 243 230 / 0.15);
+  border-radius: 14px;
+  background: #3b2a1f;
+}
+
+.tile h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.tile p {
+  margin: 4px 0 10px;
+  color: #d9c1a6;
+  font-size: 14px;
+}
+
+.tile__price {
+  color: #f2b179;
+}
