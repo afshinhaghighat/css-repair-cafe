@@ -1,0 +1,20 @@
+{
+  "id": "clipped-popover",
+  "title": "The clipped popover",
+  "category": "overflow",
+  "difficulty": 1,
+  "order": 1,
+  "brief": "A regular says the “Customise” menu on the flat white card is missing its last options. The list just stops at the bottom of the card.",
+  "goal": "The whole popover menu is visible below the card, and the card keeps its rounded corners.",
+  "hints": [
+    "The popover isn't behind anything: it's being cut off exactly at the card's edge. Which ancestor decides where its content stops?",
+    "Look at `.card`. `overflow: hidden` clips every descendant at the card's padding box, including absolutely positioned ones whose containing block is inside the card.",
+    "Remove `overflow: hidden` from `.card`, then give `.card__head` its own `border-radius: 18px 18px 0 0` so the dark header still follows the rounded corners."
+  ],
+  "explanation": "Any `overflow` value other than `visible` clips descendants at the element's padding box. An absolutely positioned child only escapes when its containing block sits outside the clipping element. Instead of clipping a whole card to round its corners, round the children that need it, or render menus in the top layer with the `popover` attribute.",
+  "viewports": [640],
+  "checks": [
+    { "type": "visible", "selector": ".popover", "label": "The whole popover menu can be seen" },
+    { "type": "visible", "selector": ".popover li:last-child", "label": "“Make it iced” is reachable" }
+  ]
+}
