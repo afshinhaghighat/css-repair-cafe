@@ -1,0 +1,20 @@
+{
+  "id": "sticky-sidebar",
+  "title": "The sidebar that won't stick",
+  "category": "overflow",
+  "difficulty": 3,
+  "order": 4,
+  "brief": "The brewing guide's “On this page” sidebar has `position: sticky`, but it scrolls away with everything else. Two separate things are stopping it.",
+  "goal": "While you scroll the guide, the sidebar stays 16px from the top of the window.",
+  "hints": [
+    "Sticky positioning needs two things: a scrolling ancestor to stick to, and room to move inside its parent. Check both.",
+    "`overflow: hidden` on `.shell` makes it the sticky element's scroll container, and `.shell` never scrolls. Separately, grid items stretch to the full row height by default, so the sidebar has no room to move.",
+    "Change `.shell` to `overflow: clip;` (it still rounds the corners but doesn't create a scroll container) and add `align-self: start;` to `.toc`."
+  ],
+  "explanation": "A sticky element sticks to its nearest ancestor that has a scrolling mechanism: any `overflow` of `hidden`, `scroll` or `auto` counts, even if it never actually scrolls. `overflow: clip` clips without creating a scroll container. And sticky can only move within its containing block, so a grid or flex item stretched to the full height has nowhere to go: `align-self: start` gives it room.",
+  "viewports": [640],
+  "checks": [
+    { "type": "sticks", "selector": ".toc", "scrollY": 400, "top": 16, "label": "The sidebar stays 16px from the top while you scroll" },
+    { "type": "visible", "selector": ".toc__title", "label": "The sidebar heading is still visible after scrolling" }
+  ]
+}
