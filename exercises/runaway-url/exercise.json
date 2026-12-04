@@ -1,0 +1,20 @@
+{
+  "id": "runaway-url",
+  "title": "The receipt that wouldn't wrap",
+  "category": "overflow",
+  "difficulty": 1,
+  "order": 2,
+  "brief": "On phones, the order-tracking link runs straight off the edge of the receipt and drags the whole page sideways.",
+  "goal": "The tracking link wraps inside the receipt and the page no longer scrolls sideways.",
+  "hints": [
+    "The receipt is the right width. It's the text inside it that has nowhere to break.",
+    "A URL has no spaces, so the browser finds no soft-wrap opportunity. The `overflow-wrap` property can allow breaks inside long words.",
+    "Add `overflow-wrap: anywhere;` to `.receipt__link`. (`word-break: break-all` also works, but it breaks every word, not only the ones that don't fit.)"
+  ],
+  "explanation": "Text only wraps at soft-wrap opportunities such as spaces and hyphens. `overflow-wrap: anywhere` lets the browser break an otherwise unbreakable string, and it also lowers the element's min-content width, so it helps inside flex and grid items too. `overflow-wrap: break-word` breaks the same way but doesn't change min-content sizing.",
+  "viewports": [375],
+  "checks": [
+    { "type": "noOverflow", "selector": ".receipt__link", "label": "The tracking link stays inside the receipt" },
+    { "type": "noOverflow", "label": "The page doesn't scroll sideways" }
+  ]
+}
