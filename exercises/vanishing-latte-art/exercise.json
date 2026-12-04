@@ -1,0 +1,19 @@
+{
+  "id": "vanishing-latte-art",
+  "title": "The vanishing latte art",
+  "category": "stacking",
+  "difficulty": 3,
+  "order": 7,
+  "brief": "The designer's foam-swirl circle is supposed to sit behind the headline, on top of the peach background. It's in the markup, but nobody can see it.",
+  "goal": "The swirl shows on the hero's background, behind the text.",
+  "hints": [
+    "The circle is there. Try deleting the hero's `background` and watch it appear. It's being painted behind that background.",
+    "`z-index: -1` sends an element below the background of its stacking context. `.hero` isn't a stacking context, so the swirl drops all the way down to the page.",
+    "Add `isolation: isolate;` to `.hero` (or `z-index: 0`). The hero becomes the stacking context, and the swirl sits between its background and its text."
+  ],
+  "explanation": "Negative z-index children paint just above their stacking context's own background. If the nearest stacking context is the root, they slide behind every ancestor's background. `isolation: isolate` creates a stacking context without changing position or z-index, which makes it the safest tool for keeping decorations inside a component.",
+  "viewports": [640],
+  "checks": [
+    { "type": "visible", "selector": ".swirl", "sample": "any", "label": "The swirl can be seen on the hero" }
+  ]
+}
