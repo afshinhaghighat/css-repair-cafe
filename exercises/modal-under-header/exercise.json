@@ -1,0 +1,20 @@
+{
+  "id": "modal-under-header",
+  "title": "The modal stuck under the header",
+  "category": "stacking",
+  "difficulty": 2,
+  "order": 5,
+  "brief": "The “Cancel this order?” dialog has `z-index: 1000`, yet the sticky header still covers its top and stays bright above the dimmed backdrop.",
+  "goal": "The backdrop dims the whole page, header included, and the dialog sits on top of everything.",
+  "hints": [
+    "A z-index of 1000 should beat the header's 10. Unless the two numbers are never compared with each other…",
+    "z-index only competes within one stacking context. Find the ancestor of `.modal` that creates its own stacking context.",
+    "`.content` has `position: relative; z-index: 1`, which traps the modal at level 1, below the header's 10. Remove `z-index: 1` from `.content`."
+  ],
+  "explanation": "Each stacking context is painted as a single layer in its parent. A child with `z-index: 1000` inside a context at `z-index: 1` can never rise above a sibling context at `z-index: 10`. Avoid giving layout wrappers a z-index, keep overlays near the end of `<body>`, or use `<dialog>` with `showModal()` so the browser puts it in the top layer.",
+  "viewports": [640],
+  "checks": [
+    { "type": "visible", "selector": ".modal__dialog", "label": "The dialog is fully visible" },
+    { "type": "visible", "selector": ".modal", "label": "The backdrop dims the header too" }
+  ]
+}

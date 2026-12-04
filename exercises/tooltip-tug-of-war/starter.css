@@ -1,0 +1,60 @@
+.page {
+  min-height: 100vh;
+  padding: 32px;
+  background: #f1ebe3;
+  color: #3b2416;
+}
+
+.title {
+  margin: 0 0 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.card {
+  position: relative;
+  z-index: 1;
+  min-height: 200px;
+  padding: 20px;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 6px 18px rgb(60 35 15 / 0.1);
+}
+
+.card h2 {
+  margin: 0 0 6px;
+  font-size: 19px;
+}
+
+.card p {
+  margin: 0 0 14px;
+  color: #6b5646;
+}
+
+.badge {
+  position: relative;
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #f3dfc7;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.tip {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 70%;
+  z-index: 999;
+  width: 250px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #3b2416;
+  color: #fff3e6;
+  font-weight: 400;
+  box-shadow: 0 10px 24px rgb(0 0 0 / 0.25);
+}

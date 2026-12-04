@@ -1,0 +1,21 @@
+{
+  "id": "grid-blowout",
+  "title": "The menu board that won't fold",
+  "category": "responsive",
+  "difficulty": 2,
+  "order": 8,
+  "brief": "The drinks board looks great on the café's big screen, but on a phone it runs off to the right and you have to scroll sideways to find the prices.",
+  "goal": "On a phone the tiles stack and nothing scrolls sideways. On a wide screen there are still at least three columns.",
+  "hints": [
+    "Three fixed 220px tracks plus the gaps need about 690px, whatever the screen size.",
+    "Let the browser work out how many tracks fit: `repeat(auto-fit, minmax(…, 1fr))` creates as many columns as there is room for.",
+    "Use `grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));`. The `min(100%, …)` stops a single track from overflowing on very narrow screens."
+  ],
+  "explanation": "Fixed track sizes don't respond to the container. `auto-fit` with `minmax()` gives you intrinsic responsiveness without media queries: tracks are at least the minimum and share the leftover space. Wrapping the minimum in `min(100%, …)` keeps a single column from being wider than a tiny container.",
+  "viewports": [360, 1024],
+  "checks": [
+    { "type": "noOverflow", "label": "The page doesn't scroll sideways" },
+    { "type": "columns", "selector": ".tile", "max": 2, "viewports": [360], "label": "Tiles stack into one or two columns on a phone" },
+    { "type": "columns", "selector": ".tile", "min": 3, "viewports": [1024], "label": "At least three columns on a wide screen" }
+  ]
+}

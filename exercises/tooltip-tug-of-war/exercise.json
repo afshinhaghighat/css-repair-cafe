@@ -1,0 +1,19 @@
+{
+  "id": "tooltip-tug-of-war",
+  "title": "The tooltip tug-of-war",
+  "category": "stacking",
+  "difficulty": 2,
+  "order": 6,
+  "brief": "The roast-level tooltip on the House blend card slides under the next card. Someone already tried `z-index: 999` on it. It didn't help.",
+  "goal": "The tooltip appears on top of the neighbouring card and can be read in full.",
+  "hints": [
+    "The tooltip's z-index is huge, so the problem isn't its number. What is it being compared against?",
+    "Each `.card` has `position: relative; z-index: 1`. That makes every card its own stacking context, and a later card with the same z-index paints on top of an earlier one, tooltip and all.",
+    "Remove `z-index: 1` from `.card` and keep `position: relative`. (Or raise only the card that shows a tooltip: `.card:has(.tip) { z-index: 2; }`.)"
+  ],
+  "explanation": "A child can never escape its parent's stacking context. When siblings share the same z-index, the one later in the document wins. Either don't create stacking contexts on repeated components, or raise the active one (`:hover`, `:focus-within`, `:has()`) above its siblings.",
+  "viewports": [640],
+  "checks": [
+    { "type": "visible", "selector": ".tip", "label": "The tooltip can be read in full" }
+  ]
+}
