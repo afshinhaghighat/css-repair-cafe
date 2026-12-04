@@ -1,0 +1,21 @@
+{
+  "id": "stubborn-photo",
+  "title": "The photo that broke the phone",
+  "category": "responsive",
+  "difficulty": 1,
+  "order": 9,
+  "brief": "The new barista-notes article has a lovely latte photo. On phones it's cropped off the side of the screen, and the first “fix” someone tried squashed it.",
+  "goal": "The photo fills the article's width on every screen without overflowing or losing its 16:9 shape.",
+  "hints": [
+    "The photo has a fixed `width: 960px`. That's wider than most phones and wider than the article itself.",
+    "`max-width: 100%` lets the image shrink, but the `height=\"540\"` attribute still applies. Shrink the width and the height has to follow.",
+    "Use `width: 100%; height: auto;` (or `max-width: 100%; height: auto;`) on `.story__photo`. Keep the width and height attributes: they let the browser reserve space before the image loads."
+  ],
+  "explanation": "Images are replaced elements with an intrinsic size, and the `width`/`height` attributes become presentational hints. `max-width: 100%` stops overflow, and `height: auto` lets the height follow the width using the intrinsic aspect ratio. Keeping the attributes still prevents layout shift.",
+  "viewports": [375, 1024],
+  "checks": [
+    { "type": "noOverflow", "label": "The page doesn't scroll sideways" },
+    { "type": "contained", "selector": ".story__photo", "within": ".story", "label": "The photo fits inside the article" },
+    { "type": "aspectRatio", "selector": ".story__photo", "ratio": 1.7778, "label": "The photo keeps its 16:9 shape" }
+  ]
+}
