@@ -18,7 +18,7 @@ export default defineConfig({
     { name: 'phone', use: { ...devices['Pixel 7'] }, testMatch: /responsive\.spec\.ts/ },
   ],
   webServer: {
-    command: `npm run build && npx astro preview --port ${port}`,
+    command: `npm run build && npx astro preview --port ${port} --ignore-lock`,
     url: `http://localhost:${port}/css-repair-cafe/`,
     reuseExistingServer: !process.env.CI,
     timeout: 180_000,
