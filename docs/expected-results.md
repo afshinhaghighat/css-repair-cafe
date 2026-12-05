@@ -96,7 +96,7 @@ The roast-level tooltip on the House blend card slides under the next card. Some
 
 **Topic:** stacking · **Difficulty:** 3 of 3 · **Viewports:** 640px
 
-The designer's foam-swirl circle is supposed to sit behind the headline, on top of the peach background. It's in the markup, but nobody can see it.
+The designer's foam-swirl circle is supposed to sit behind the headline, on top of the pale green background. It's in the markup, but nobody can see it.
 
 ![Starter and expected result for The vanishing latte art](images/expected/vanishing-latte-art-v2.png)
 
