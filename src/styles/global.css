@@ -1,12 +1,12 @@
 /* ------------------------------------------------------------------
    CSS Repair Café: a matcha bar palette by day, deep matcha after hours.
-   Fonts: Playfair Display (display), DM Sans (text), system mono (code).
+   Fonts: Open Sans (display and text), system mono (code).
    ------------------------------------------------------------------ */
 
 :root {
   color-scheme: light;
-  --font-display: 'Playfair Display', Georgia, serif;
-  --font-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Open Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-body: 'Open Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
 
   --paper: #f7fee7;
@@ -424,10 +424,10 @@ kbd {
 .hero h1 {
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(42px, 6.4vw, 78px);
+  font-size: clamp(40px, 6vw, 74px);
   font-weight: 800;
-  line-height: 1.02;
-  letter-spacing: -0.02em;
+  line-height: 1.04;
+  letter-spacing: -0.035em;
 }
 
 .hero h1 em {
