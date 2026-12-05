@@ -1,8 +1,8 @@
 .page {
   min-height: 100vh;
   padding: 24px;
-  background: #2b1d14;
-  color: #fff3e6;
+  background: #17240f;
+  color: #f7fee7;
 }
 
 .board__head h1 {
@@ -12,7 +12,7 @@
 
 .board__head p {
   margin: 4px 0 20px;
-  color: #d9c1a6;
+  color: #c9d9b0;
 }
 
 .tiles {
@@ -26,9 +26,9 @@
 
 .tile {
   padding: 16px;
-  border: 1px solid rgb(255 243 230 / 0.15);
+  border: 1px solid rgb(247 254 231 / 0.15);
   border-radius: 14px;
-  background: #3b2a1f;
+  background: #24331a;
 }
 
 .tile h2 {
@@ -38,10 +38,10 @@
 
 .tile p {
   margin: 4px 0 10px;
-  color: #d9c1a6;
+  color: #c9d9b0;
   font-size: 14px;
 }
 
 .tile__price {
-  color: #f2b179;
+  color: #f9a8d4;
 }

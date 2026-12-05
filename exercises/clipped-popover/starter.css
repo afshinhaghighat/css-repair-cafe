@@ -1,14 +1,14 @@
 .page {
   min-height: 100vh;
   padding: 32px;
-  background: #f3ece2;
+  background: #f1f5ec;
 }
 
 .card {
   max-width: 420px;
   border-radius: 18px;
-  background: #fffdf9;
-  box-shadow: 0 10px 30px rgb(60 35 15 / 0.12);
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgb(20 35 10 / 0.12);
   /* Keeps the dark header inside the rounded corners. */
   overflow: hidden;
 }
@@ -18,8 +18,8 @@
   align-items: center;
   justify-content: space-between;
   padding: 14px 18px;
-  background: #3b2416;
-  color: #fff3e6;
+  background: #1a2e05;
+  color: #f7fee7;
 }
 
 .card__title {
@@ -52,8 +52,8 @@
   list-style: none;
   border-radius: 12px;
   background: #ffffff;
-  color: #3b2416;
-  box-shadow: 0 12px 28px rgb(60 35 15 / 0.22);
+  color: #1a2e05;
+  box-shadow: 0 12px 28px rgb(20 35 10 / 0.22);
 }
 
 .popover li {
@@ -62,18 +62,18 @@
 }
 
 .popover li:first-child {
-  background: #f6e7d6;
+  background: #ecfccb;
 }
 
 .card__body {
   margin: 0;
   padding: 16px 18px 4px;
-  color: #5b4636;
+  color: #4a5a3e;
 }
 
 .card__price {
   margin: 0;
   padding: 0 18px 18px;
-  color: #b5532c;
+  color: #be185d;
   font-weight: 700;
 }

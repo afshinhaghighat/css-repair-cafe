@@ -1,8 +1,8 @@
 .page {
   min-height: 100vh;
   padding: 32px;
-  background: #f1ebe3;
-  color: #3b2416;
+  background: #eef2e8;
+  color: #1a2e05;
 }
 
 .title {
@@ -22,7 +22,7 @@
   padding: 20px;
   border-radius: 16px;
   background: #ffffff;
-  box-shadow: 0 6px 18px rgb(60 35 15 / 0.1);
+  box-shadow: 0 6px 18px rgb(20 35 10 / 0.1);
 }
 
 .card h2 {
@@ -32,7 +32,7 @@
 
 .card p {
   margin: 0 0 14px;
-  color: #6b5646;
+  color: #56634b;
 }
 
 .badge {
@@ -40,7 +40,7 @@
   display: inline-block;
   padding: 4px 10px;
   border-radius: 999px;
-  background: #f3dfc7;
+  background: #fce7f3;
   font-size: 13px;
   font-weight: 600;
 }
@@ -53,8 +53,8 @@
   width: 250px;
   padding: 10px 12px;
   border-radius: 10px;
-  background: #3b2416;
-  color: #fff3e6;
+  background: #1a2e05;
+  color: #f7fee7;
   font-weight: 400;
   box-shadow: 0 10px 24px rgb(0 0 0 / 0.25);
 }

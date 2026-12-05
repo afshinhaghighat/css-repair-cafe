@@ -1,7 +1,7 @@
 .page {
   min-height: 100vh;
   padding: 24px;
-  background: #fffaf3;
+  background: #fbfdf7;
 }
 
 .hero {
@@ -9,8 +9,8 @@
   isolation: isolate;
   padding: 40px 32px;
   border-radius: 24px;
-  background: #fbdcc0;
-  color: #3b2416;
+  background: #e7f5d0;
+  color: #1a2e05;
 }
 
 .swirl {
@@ -22,9 +22,9 @@
   height: 210px;
   border-radius: 50%;
   background:
-    radial-gradient(circle at 50% 58%, #fff6ea 0 22%, transparent 23%),
-    radial-gradient(circle at 50% 50%, #c98a5a 0 38%, transparent 39%),
-    radial-gradient(circle at 50% 50%, #fff6ea 0 52%, #a8653a 53%);
+    radial-gradient(circle at 50% 58%, #f7fee7 0 22%, transparent 23%),
+    radial-gradient(circle at 50% 50%, #84a94b 0 38%, transparent 39%),
+    radial-gradient(circle at 50% 50%, #f7fee7 0 52%, #4d7c0f 53%);
 }
 
 .eyebrow {
@@ -33,7 +33,7 @@
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: #b5532c;
+  color: #be185d;
 }
 
 .hero h1 {
@@ -46,14 +46,14 @@
 .lede {
   max-width: 55%;
   margin: 0 0 20px;
-  color: #6b4a33;
+  color: #3f6212;
 }
 
 .cta {
   display: inline-block;
   padding: 10px 18px;
   border-radius: 999px;
-  background: #3b2416;
-  color: #fff3e6;
+  background: #1a2e05;
+  color: #f7fee7;
   text-decoration: none;
 }
