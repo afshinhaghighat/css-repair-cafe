@@ -61,10 +61,12 @@
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
+    "@lucide/astro": "^1.88.0",
     "@playwright/test": "1.63.0",
     "@types/node": "22.20.7",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
+    "lucide-react": "^1.88.0",
     "typescript": "5.9.3",
     "vitest": "5.1.2"
   }
