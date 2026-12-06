@@ -16,7 +16,7 @@ measure the real rendered layout to prove your fix works.
 
 **[Open the café →](https://afshinhaghighat.github.io/css-repair-cafe/)**
 
-[![The CSS Repair Café workbench: the clipped popover exercise with a failing check, two hints revealed and the side-by-side comparison](docs/images/workbench-v2.png)](https://afshinhaghighat.github.io/css-repair-cafe/)
+[![The CSS Repair Café workbench: the clipped popover exercise with a failing check, two hints revealed and the side-by-side comparison](docs/images/workbench-v3.png)](https://afshinhaghighat.github.io/css-repair-cafe/)
 
 ## What it's for
 
@@ -50,7 +50,7 @@ measure the real rendered layout to prove your fix works.
 
 | After hours (dark mode), ticket fixed | On a phone |
 | --- | --- |
-| ![The modal exercise solved in dark mode, with passing checks, all hints and the “What was broken” note](docs/images/solved-dark-v2.png) | ![The workbench on a phone](docs/images/phone-v2.png) |
+| ![The modal exercise solved in dark mode, with passing checks, all hints and the “What was broken” note](docs/images/solved-dark-v3.png) | ![The workbench on a phone](docs/images/phone-v3.png) |
 
 ## Quickstart
 
