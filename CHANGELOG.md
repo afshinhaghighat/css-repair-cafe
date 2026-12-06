@@ -3,6 +3,7 @@
 ## Unreleased
 
 - Demo: refreshed color palette (matcha green with pink accents) and typography (Open Sans).
+- Demo: icons now come from Lucide.
 
 ## 0.1.0 (2026-12-04)
 
