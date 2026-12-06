@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { Moon, Sun } from '@lucide/astro';
 import CafeApp from '../components/CafeApp.tsx';
 import { exercises } from '../lib/exercises';
 import { CATEGORY_LABELS, type Category } from '../lib/types';
@@ -58,7 +59,8 @@ const exampleJson = `{
       <a href={repo} rel="noopener">GitHub</a>
     </nav>
     <button class="theme-toggle" type="button" aria-label="Switch between light and dark mode" data-theme-toggle>
-      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path class="sun" d="M12 4V2m0 20v-2m8-8h2M2 12h2m13.66-5.66 1.41-1.41M4.93 19.07l1.41-1.41m0-11.32L4.93 4.93m14.14 14.14-1.41-1.41M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10z"/><path class="moon" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <Sun class="sun" size={18} aria-hidden="true" />
+      <Moon class="moon" size={18} aria-hidden="true" />
     </button>
   </header>
 
