@@ -1,5 +1,6 @@
 import type { CheckResult } from '../lib/types';
 import { richText } from './HintsPanel';
+import { Check, X } from 'lucide-react';
 
 export type CheckStatus =
   | { kind: 'idle' }
@@ -45,7 +46,7 @@ export function CheckPanel({ status, onCheck, goal, multiViewport, lintErrors }:
             <ul className="checks__list">
               {status.results.map((r, i) => (
                 <li key={i} data-pass={r.pass || undefined}>
-                  <span className="checks__icon" aria-hidden="true">{r.pass ? '✓' : '✕'}</span>
+                  <span className="checks__icon" aria-hidden="true">{r.pass ? <Check size={14} strokeWidth={3} /> : <X size={14} strokeWidth={3} />}</span>
                   <span>
                     <span className="checks__label">
                       {r.label}
