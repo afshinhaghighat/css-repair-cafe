@@ -215,6 +215,10 @@ Expected result: `9 passed`.
 [Astro 7](https://astro.build) with a single React 19 island, [CodeMirror 6](https://codemirror.net),
 TypeScript in strict mode, Vitest and Playwright. The font is Open Sans.
 
+## Changelog and versions
+
+Every merged change is logged in [CHANGELOG.md](CHANGELOG.md), and each version is tagged with a [GitHub release](https://github.com/afshinhaghighat/css-repair-cafe/releases). Fixes are patch releases and new features are minor releases; while the version is 0.x, a breaking change is a minor release marked **Breaking:** in the changelog. Each pull request adds a changeset (`npx changeset`); see [RELEASING.md](RELEASING.md).
+
 ## License
 
 [MIT](LICENSE) © [Afshin Haghighatnia](https://afshin.dev)
