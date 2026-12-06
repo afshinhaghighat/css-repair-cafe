@@ -758,18 +758,16 @@ kbd {
   gap: 1px;
 }
 
-.bean ellipse {
-  fill: var(--line);
+.bean {
+  color: var(--line);
 }
-.bean path {
-  stroke: var(--surface);
-}
-.bean--on ellipse {
-  fill: var(--accent);
+.bean--on {
+  color: var(--accent);
+  fill: color-mix(in srgb, currentColor 22%, transparent);
 }
 
-:root[data-theme='dark'] .bean--on ellipse {
-  fill: var(--crema);
+:root[data-theme='dark'] .bean--on {
+  color: var(--crema);
 }
 
 /* Loyalty card */
@@ -851,7 +849,7 @@ kbd {
   stroke-linejoin: round;
 }
 
-.stamp svg path:first-child {
+.stamp svg path:nth-child(3) {
   fill: currentColor;
   fill-opacity: 0.25;
 }
@@ -1219,8 +1217,6 @@ kbd {
   border-radius: 50%;
   background: var(--berry-soft);
   color: var(--berry);
-  font-size: 12px;
-  font-weight: 800;
 }
 
 .checks__list li[data-pass] .checks__icon {

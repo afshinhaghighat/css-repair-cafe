@@ -1,5 +1,6 @@
 import type { Exercise } from '../lib/types';
 import type { ExerciseStore } from '../lib/store';
+import { Coffee } from 'lucide-react';
 
 interface Props {
   exercises: readonly Exercise[];
@@ -43,12 +44,7 @@ export function LoyaltyCard({ exercises, store, onSelect, onClear, compact = fal
                 tabIndex={onSelect ? 0 : -1}
               >
                 {done ? (
-                  <svg viewBox="0 0 32 32" aria-hidden="true">
-                    <path d="M8 12h14v6.5a6.5 6.5 0 0 1-6.5 6.5h-1A6.5 6.5 0 0 1 8 18.5z" />
-                    <path d="M22 14h1.5a3 3 0 0 1 0 6H22" />
-                    <path d="M5 28h22" />
-                    <path d="M12.5 4.5c-1 2 1 3 0 5M17.5 4.5c-1 2 1 3 0 5" />
-                  </svg>
+                  <Coffee aria-hidden="true" />
                 ) : (
                   <span>{i + 1}</span>
                 )}
