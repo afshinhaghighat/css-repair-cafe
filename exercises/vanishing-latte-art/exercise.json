@@ -4,7 +4,7 @@
   "category": "stacking",
   "difficulty": 3,
   "order": 7,
-  "brief": "The designer's foam-swirl circle is supposed to sit behind the headline, on top of the peach background. It's in the markup, but nobody can see it.",
+  "brief": "The designer's foam-swirl circle is supposed to sit behind the headline, on top of the pale green background. It's in the markup, but nobody can see it.",
   "goal": "The swirl shows on the hero's background, behind the text.",
   "hints": [
     "The circle is there. Try deleting the hero's `background` and watch it appear. It's being painted behind that background.",

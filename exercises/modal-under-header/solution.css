@@ -1,6 +1,6 @@
 body {
-  background: #f3ece2;
-  color: #3b2416;
+  background: #f1f5ec;
+  color: #1a2e05;
 }
 
 .topbar {
@@ -12,8 +12,8 @@ body {
   justify-content: space-between;
   height: 64px;
   padding: 0 24px;
-  background: #3b2416;
-  color: #fff3e6;
+  background: #1a2e05;
+  color: #f7fee7;
 }
 
 .topbar__nav {
@@ -44,7 +44,7 @@ body {
 
 .ticket p {
   margin: 4px 0 0;
-  color: #7a6656;
+  color: #5d6b55;
 }
 
 .modal {
@@ -54,14 +54,14 @@ body {
   display: grid;
   place-items: start center;
   padding-top: 28px;
-  background: rgb(30 18 10 / 0.6);
+  background: rgb(12 20 6 / 0.6);
 }
 
 .modal__dialog {
   width: min(360px, calc(100% - 32px));
   padding: 22px;
   border-radius: 18px;
-  background: #fffdf9;
+  background: #ffffff;
   box-shadow: 0 20px 50px rgb(0 0 0 / 0.3);
 }
 
@@ -71,7 +71,7 @@ body {
 
 .modal__dialog p {
   margin: 0 0 18px;
-  color: #6b5646;
+  color: #56634b;
 }
 
 .modal__actions {
@@ -82,7 +82,7 @@ body {
 
 .modal__actions button {
   padding: 8px 14px;
-  border: 1px solid #d8c6b2;
+  border: 1px solid #cfdabf;
   border-radius: 999px;
   background: #ffffff;
   color: inherit;
@@ -90,7 +90,7 @@ body {
 }
 
 .modal__actions .danger {
-  border-color: #b5532c;
-  background: #b5532c;
+  border-color: #be185d;
+  background: #be185d;
   color: #ffffff;
 }

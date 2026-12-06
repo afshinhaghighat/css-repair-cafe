@@ -23,7 +23,7 @@ test.describe('clipped popover walkthrough', () => {
     // 3. The learner edits the CSS themselves.
     const fixed = starter
       .replace('  /* Keeps the dark header inside the rounded corners. */\n  overflow: hidden;\n', '')
-      .replace('  background: #3b2416;\n  color: #fff3e6;', '  border-radius: 18px 18px 0 0;\n  background: #3b2416;\n  color: #fff3e6;');
+      .replace('  background: #1a2e05;\n  color: #f7fee7;', '  border-radius: 18px 18px 0 0;\n  background: #1a2e05;\n  color: #f7fee7;');
     expect(fixed).not.toBe(starter);
     await replaceCss(page, fixed);
     result = await runCheck(page);

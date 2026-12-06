@@ -1,12 +1,12 @@
 .page {
   min-height: 100vh;
   padding: 24px;
-  background: #f1ebe3;
+  background: #eef2e8;
 }
 
 .title {
   margin: 0 0 16px;
-  color: #3b2416;
+  color: #1a2e05;
 }
 
 .orders {
@@ -26,7 +26,7 @@
   padding: 12px 14px;
   border-radius: 14px;
   background: #ffffff;
-  box-shadow: 0 4px 14px rgb(60 35 15 / 0.08);
+  box-shadow: 0 4px 14px rgb(20 35 10 / 0.08);
 }
 
 .order__avatar {
@@ -36,8 +36,8 @@
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  background: #d9b38c;
-  color: #3b2416;
+  background: #b5d38a;
+  color: #1a2e05;
   font-weight: 700;
 }
 
@@ -49,12 +49,12 @@
 .order__name {
   margin: 0;
   font-weight: 600;
-  color: #3b2416;
+  color: #1a2e05;
 }
 
 .order__items {
   margin: 0;
-  color: #7a6656;
+  color: #5d6b55;
   font-size: 14px;
   white-space: nowrap;
   overflow: hidden;
@@ -66,8 +66,8 @@
   padding: 8px 14px;
   border: 0;
   border-radius: 999px;
-  background: #3b2416;
-  color: #fff3e6;
+  background: #1a2e05;
+  color: #f7fee7;
   font: inherit;
   font-size: 14px;
 }

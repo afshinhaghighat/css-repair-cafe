@@ -75,7 +75,7 @@ one line to `.card__head`:
 .card__head {
   /* … */
   border-radius: 18px 18px 0 0;
-  background: #3b2416;
+  background: #1a2e05;
 }
 ```
 

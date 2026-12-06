@@ -1,18 +1,18 @@
 .page {
   min-height: 100vh;
   padding: 24px;
-  background: #e9e2d6;
+  background: #e2e8da;
 }
 
 .receipt {
   max-width: 320px;
   margin: 0 auto;
   padding: 24px 20px;
-  background: #fffefb;
-  border-top: 6px dashed #e9e2d6;
-  border-bottom: 6px dashed #e9e2d6;
-  box-shadow: 0 6px 18px rgb(40 30 20 / 0.12);
-  color: #2e241c;
+  background: #ffffff;
+  border-top: 6px dashed #e2e8da;
+  border-bottom: 6px dashed #e2e8da;
+  box-shadow: 0 6px 18px rgb(20 30 15 / 0.12);
+  color: #1f2a17;
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   font-size: 14px;
 }
@@ -28,8 +28,8 @@
 .receipt__lines {
   margin: 0;
   padding: 12px 0;
-  border-top: 1px dashed #b9ab98;
-  border-bottom: 1px dashed #b9ab98;
+  border-top: 1px dashed #a3b096;
+  border-bottom: 1px dashed #a3b096;
 }
 
 .receipt__lines div {
@@ -50,19 +50,19 @@
   margin: 16px 0 4px;
   font-size: 12px;
   text-transform: uppercase;
-  color: #7a6a58;
+  color: #626f58;
 }
 
 .receipt__link {
   margin: 0;
   padding: 8px;
-  background: #f4efe6;
+  background: #f3f6ee;
   border-radius: 6px;
-  color: #a2401c;
+  color: #9d174d;
 }
 
 .receipt__note {
   margin: 16px 0 0;
   text-align: center;
-  color: #7a6a58;
+  color: #626f58;
 }

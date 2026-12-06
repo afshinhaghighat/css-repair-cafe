@@ -1,8 +1,8 @@
 .page {
   min-height: 100vh;
   padding: 20px;
-  background: #f6f0e8;
-  color: #3b2416;
+  background: #f4f7f0;
+  color: #1a2e05;
 }
 
 .story {
@@ -22,7 +22,7 @@
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: #b5532c;
+  color: #be185d;
 }
 
 .story h1 {
@@ -32,5 +32,5 @@
 }
 
 .story p {
-  color: #5b4636;
+  color: #4a5a3e;
 }

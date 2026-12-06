@@ -8,7 +8,7 @@ Each image shows the untouched starter on the left (“Your fix”) and the expe
 
 A regular says the “Customise” menu on the flat white card is missing its last options. The list just stops at the bottom of the card.
 
-![Starter and expected result for The clipped popover](images/expected/clipped-popover-v1.png)
+![Starter and expected result for The clipped popover](images/expected/clipped-popover-v2.png)
 
 **Checks**
 
@@ -23,7 +23,7 @@ A regular says the “Customise” menu on the flat white card is missing its la
 
 On phones, the order-tracking link runs straight off the edge of the receipt and drags the whole page sideways.
 
-![Starter and expected result for The receipt that wouldn't wrap](images/expected/runaway-url-v1.png)
+![Starter and expected result for The receipt that wouldn't wrap](images/expected/runaway-url-v2.png)
 
 **Checks**
 
@@ -38,7 +38,7 @@ On phones, the order-tracking link runs straight off the edge of the receipt and
 
 Big orders push the “Reorder” button out of the row, even though the item list is supposed to end in “…”.
 
-![Starter and expected result for The row that shoves its button out](images/expected/flex-squish-v1.png)
+![Starter and expected result for The row that shoves its button out](images/expected/flex-squish-v2.png)
 
 **Checks**
 
@@ -54,7 +54,7 @@ Big orders push the “Reorder” button out of the row, even though the item li
 
 The brewing guide's “On this page” sidebar has `position: sticky`, but it scrolls away with everything else. Two separate things are stopping it.
 
-![Starter and expected result for The sidebar that won't stick](images/expected/sticky-sidebar-v1.png)
+![Starter and expected result for The sidebar that won't stick](images/expected/sticky-sidebar-v2.png)
 
 **Checks**
 
@@ -69,7 +69,7 @@ The brewing guide's “On this page” sidebar has `position: sticky`, but it sc
 
 The “Cancel this order?” dialog has `z-index: 1000`, yet the sticky header still covers its top and stays bright above the dimmed backdrop.
 
-![Starter and expected result for The modal stuck under the header](images/expected/modal-under-header-v1.png)
+![Starter and expected result for The modal stuck under the header](images/expected/modal-under-header-v2.png)
 
 **Checks**
 
@@ -84,7 +84,7 @@ The “Cancel this order?” dialog has `z-index: 1000`, yet the sticky header s
 
 The roast-level tooltip on the House blend card slides under the next card. Someone already tried `z-index: 999` on it. It didn't help.
 
-![Starter and expected result for The tooltip tug-of-war](images/expected/tooltip-tug-of-war-v1.png)
+![Starter and expected result for The tooltip tug-of-war](images/expected/tooltip-tug-of-war-v2.png)
 
 **Checks**
 
@@ -96,9 +96,9 @@ The roast-level tooltip on the House blend card slides under the next card. Some
 
 **Topic:** stacking · **Difficulty:** 3 of 3 · **Viewports:** 640px
 
-The designer's foam-swirl circle is supposed to sit behind the headline, on top of the peach background. It's in the markup, but nobody can see it.
+The designer's foam-swirl circle is supposed to sit behind the headline, on top of the pale green background. It's in the markup, but nobody can see it.
 
-![Starter and expected result for The vanishing latte art](images/expected/vanishing-latte-art-v1.png)
+![Starter and expected result for The vanishing latte art](images/expected/vanishing-latte-art-v2.png)
 
 **Checks**
 
@@ -112,7 +112,7 @@ The designer's foam-swirl circle is supposed to sit behind the headline, on top 
 
 The drinks board looks great on the café's big screen, but on a phone it runs off to the right and you have to scroll sideways to find the prices.
 
-![Starter and expected result for The menu board that won't fold](images/expected/grid-blowout-v1.png)
+![Starter and expected result for The menu board that won't fold](images/expected/grid-blowout-v2.png)
 
 **Checks**
 
@@ -128,7 +128,7 @@ The drinks board looks great on the café's big screen, but on a phone it runs o
 
 The new barista-notes article has a lovely latte photo. On phones it's cropped off the side of the screen, and the first “fix” someone tried squashed it.
 
-![Starter and expected result for The photo that broke the phone](images/expected/stubborn-photo-v1.png)
+![Starter and expected result for The photo that broke the phone](images/expected/stubborn-photo-v2.png)
 
 **Checks**
 
