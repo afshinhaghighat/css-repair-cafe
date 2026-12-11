@@ -1,6 +1,6 @@
 {
   "name": "css-repair-cafe",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Learn CSS layout debugging by fixing interactive broken examples in a sandboxed editor, with staged hints, an expected result and automatic layout checks.",
   "keywords": [
